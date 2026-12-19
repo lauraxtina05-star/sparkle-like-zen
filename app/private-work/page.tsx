@@ -17,7 +17,7 @@ export default function InnerTemple(){
         <div className="session-price"><b>Virtual · 60 minutes · $111</b><span>Mobile available by inquiry. Pricing varies by location and travel.</span></div>
         <div className="actions"><CalBookingButton event="inner-temple">Book Your Session</CalBookingButton><a className="text-link" href="#questions">Have a Question? →</a></div>
       </div>
-      <div className="page-hero-image image-reveal"><Image src="/images/reiki-treatment.JPG" alt="Zen supporting a client during The Inner Temple" fill priority sizes="(max-width:850px) 100vw, 48vw"/></div>
+      <div className="page-hero-image inner-temple-virtual-photo image-reveal"><Image src="/images/zen-inner-temple-virtual.jpg" alt="Zen holding a clear crystal while preparing sacred space for a virtual Inner Temple session" fill priority sizes="(max-width:850px) 100vw, 48vw"/></div>
     </section>
 
     <section className="temple-introduction reveal">

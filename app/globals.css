@@ -1663,6 +1663,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .event-hero-photo{border-radius:4px 150px 4px 4px;border:1px solid color-mix(in srgb,var(--gold) 58%,transparent)}
 .event-hero-photo img{object-position:center 44%}
 .event-form-section>div{max-width:620px}
+.inner-temple-virtual-photo img{object-position:center 42%}
 
 .crystals-hero-image{border-radius:4px 170px 4px 4px}
 .crystals-hero-image img{object-position:center 48%}
@@ -1688,6 +1689,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
   .circle-intro>p:last-child{margin-left:0}
   .event-hero-photo{margin:28px 24px 0;min-height:520px}
   .event-hero-photo img{object-position:center 42%}
+  .inner-temple-virtual-photo img{object-position:center 38%}
   .crystals-hero-image img{object-position:center 43%}
 }
 
