@@ -1285,27 +1285,28 @@ form>.button{margin-top:32px}
 
 .unique-journey{
   display:grid;
-  grid-template-columns:minmax(320px,.82fr) minmax(0,1.18fr);
-  min-height:780px;
+  grid-template-columns:minmax(340px,.9fr) minmax(0,1.1fr);
+  min-height:720px;
   overflow:hidden;
-  background:#100b08;
+  background:var(--red);
   color:var(--ivory);
+  border-block:1px solid color-mix(in srgb,var(--gold) 58%,transparent);
 }
-.unique-journey-photo{position:relative;min-height:780px;overflow:hidden}
+.unique-journey-photo{position:relative;min-height:720px;overflow:hidden}
 .unique-journey-photo::after{
   content:'';
   position:absolute;
   inset:0;
-  background:linear-gradient(90deg,transparent 72%,#100b08 100%);
+  background:linear-gradient(90deg,transparent 72%,var(--red) 100%);
   pointer-events:none;
 }
-.unique-journey-photo img{object-fit:cover;object-position:center}
-.unique-journey-copy{max-width:720px;align-self:center;padding:clamp(72px,9vw,130px) clamp(24px,8vw,118px) clamp(72px,9vw,130px) clamp(42px,6vw,92px)}
+.unique-journey-photo img{object-fit:cover;object-position:center 42%}
+.unique-journey-copy{max-width:720px;align-self:center;padding:clamp(72px,9vw,130px) clamp(24px,8vw,118px) clamp(72px,9vw,130px) clamp(42px,6vw,92px);border-left:1px solid color-mix(in srgb,var(--gold) 38%,transparent)}
 .unique-journey .eyebrow{color:var(--gold)}
 .unique-journey h2{margin:16px 0 34px;color:var(--ivory)}
-.unique-journey-copy>p:not(.eyebrow){font:17px/1.72 Georgia,serif;color:color-mix(in srgb,var(--ivory) 88%,transparent)}
+.unique-journey-copy>p:not(.eyebrow){font:17px/1.72 Georgia,serif;color:color-mix(in srgb,var(--ivory) 94%,transparent)}
 .unique-journey-copy>p:not(.eyebrow)+p{margin-top:18px}
-.unique-journey .unique-closing{margin-top:30px;color:var(--rose);font-size:clamp(22px,2.1vw,29px);font-style:italic}
+.unique-journey .unique-closing{margin-top:30px;color:var(--ivory);font-size:clamp(22px,2.1vw,29px);font-style:italic}
 .unique-journey .unique-last{color:var(--gold);font-style:italic}
 
 .temple-integration{
@@ -1373,9 +1374,9 @@ form>.button{margin-top:32px}
   .virtual-steps{grid-template-columns:1fr;padding:90px 24px;gap:48px}
   .virtual-steps-heading h2{font-size:clamp(38px,11vw,54px)}
   .unique-journey{grid-template-columns:1fr;min-height:0}
-  .unique-journey-photo{min-height:620px}
-  .unique-journey-photo::after{background:linear-gradient(0deg,#100b08 0%,transparent 24%)}
-  .unique-journey-copy{padding:74px 24px 96px}
+  .unique-journey-photo{min-height:clamp(460px,128vw,560px)}
+  .unique-journey-photo::after{background:linear-gradient(0deg,var(--red) 0%,transparent 25%)}
+  .unique-journey-copy{padding:70px 24px 92px;border-left:0;border-top:1px solid color-mix(in srgb,var(--gold) 38%,transparent)}
   .temple-integration{grid-template-columns:1fr;padding:88px 24px;gap:48px}
   .integration-closing{grid-column:auto;margin-top:12px;text-align:left}
   .temple-philosophy{padding:100px 24px}
@@ -1384,7 +1385,7 @@ form>.button{margin-top:32px}
 @media(max-width:380px){
   .inner-temple-page .inner-temple-hero-copy{padding-top:56px}
   .sacred-space-copy>p:not(.eyebrow),.temple-philosophy>p:not(.eyebrow){font-size:16px}
-  .unique-journey-photo{min-height:540px}
+  .unique-journey-photo{min-height:460px}
   .integration-list li{font-size:20px}
 }
 
