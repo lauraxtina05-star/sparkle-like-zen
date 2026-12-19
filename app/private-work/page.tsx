@@ -17,7 +17,7 @@ export default function InnerTemple(){
         <div className="session-price"><b>Virtual · 60 minutes · $111</b><span>Mobile available by inquiry. Pricing varies by location and travel.</span></div>
         <div className="actions"><CalBookingButton event="inner-temple">Book Your Session</CalBookingButton><a className="text-link" href="#questions">Have a Question? →</a></div>
       </div>
-      <div className="page-hero-image inner-temple-virtual-photo image-reveal"><Image src="/images/zen-inner-temple-stillness.jpg" alt="Zen resting with her eyes closed in warm garden light" fill priority sizes="(max-width:850px) 100vw, 48vw"/></div>
+      <div className="page-hero-image inner-temple-virtual-photo image-reveal"><Image src="/images/zen-inner-temple-prayer.jpg" alt="Zen smiling with her hands together in prayer in warm garden light" fill priority sizes="(max-width:850px) 100vw, 48vw"/></div>
     </section>
 
     <section className="temple-introduction reveal">
