@@ -1,9 +1,9 @@
 import Image from 'next/image';
-import {Footer, Header} from './components';
+import {EditorialArrow, Footer, Header} from './components';
 
 const animalWA='https://wa.me/17862018993?text=Hi%20Zen!%20I%E2%80%99d%20love%20to%20learn%20more%20about%20Reiki%20for%20my%20fur%20baby.';
 
-function ArrowMark(){return <svg className="cta-arrow" aria-hidden="true" viewBox="0 0 24 12"><path d="M1 6h20M16 1l5 5-5 5"/></svg>}
+function ArrowMark(){return <EditorialArrow/>}
 
 export default function Home(){return <main className="immersive-home"><Header/>
   <section className="art-hero"><Image src="/images/theme-image.JPG" alt="A luminous garden landscape with a golden spiral" fill priority sizes="100vw"/><div className="art-hero-veil"/><div className="art-hero-copy reveal"><h1>Come home to inner knowing.</h1><p>I create personal spiritual experiences that quiet the noise, invite reconnection, and carry what is discovered into everyday life.</p><div className="actions"><a className="button button-accent" href="/private-work">Explore The Inner Temple<ArrowMark/></a><a className="editorial-link" href="/circles-events">Circles + Events<ArrowMark/></a></div></div><p className="hero-whisper">The tools offer support. Inner knowing leads.</p></section>

@@ -19,7 +19,6 @@ export default function LinksPage(){return <main className="links-page">
     <header className="links-intro">
       <a href="/" className="brand-logo brand-logo-links" aria-label="Sparkle Like Zen home"><Image src="/images/sparkle-like-zen-logo-display.JPG" alt="" width={94} height={94} priority/></a>
       <div className="links-gong-image"><Image src="/images/hero-gong.JPG" alt="Zen seated in front of a gong" fill priority sizes="(max-width: 620px) calc(100vw - 36px), 580px"/></div>
-      <p className="eyebrow">A quiet space</p>
       <h1>Sparkle Like Zen</h1>
       <p className="links-deck">A quiet space for reflection, reconnection, and inner knowing.</p>
     </header>
@@ -33,7 +32,7 @@ export default function LinksPage(){return <main className="links-page">
         <a href="/crystals"><span>Crystal Concierge</span><ArrowIcon/></a>
       </div>
 
-      <a className="links-community" href={whatsappCommunity} target="_blank" rel="noopener noreferrer"><span className="eyebrow">Stay close</span><strong>Join My WhatsApp Community</strong><ArrowIcon/></a>
+      <a className="links-community" href={whatsappCommunity} target="_blank" rel="noopener noreferrer"><strong>Join My WhatsApp Community</strong><ArrowIcon/></a>
       <a className="links-newsletter" href="/#community"><span>Stay Connected</span><small>Notes, circles, and thoughtful offerings</small><ArrowIcon/></a>
     </nav>
 

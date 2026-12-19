@@ -1621,3 +1621,83 @@ form>.button{margin-top:32px}
   .cta-arrow,.immersive-home .button{transition:none}
   .immersive-home a:hover .cta-arrow{transform:none}
 }
+
+/* Site-wide editorial refinement: quieter labels, open layouts, one CTA
+   language, and photography that leads without turning every section into a card. */
+.button{
+  gap:12px;
+  min-height:48px;
+  border-radius:8px 8px 2px 8px;
+  box-shadow:inset 0 -2px 0 color-mix(in srgb,var(--gold) 28%,transparent);
+}
+.button:hover{box-shadow:inset 0 -2px 0 color-mix(in srgb,var(--gold) 45%,transparent),0 8px 18px color-mix(in srgb,var(--ink) 10%,transparent)}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+.button:hover .cta-arrow,a:hover>.cta-arrow{transform:translateX(4px)}
+
+/* These phrases repeated what the adjacent headline already says. */
+.immersive-home .eyebrow,
+.sacred-space-copy>.eyebrow,
+.unique-journey-copy>.eyebrow,
+.temple-integration-intro>.eyebrow,
+.temple-philosophy>.eyebrow,
+.booking-intro>.eyebrow,
+.inquiry-questions .eyebrow,
+.whatsapp-community>.eyebrow,
+.community-signup>div>.eyebrow,
+.crystal-concierge .eyebrow,
+.crystal-detail .eyebrow{display:none}
+
+.reveal{animation:none}
+.image-reveal{animation-duration:.55s}
+.belief:after,.signature:after,.world-paths:after,.gather:after,.zen-and-pets:after,.circle-intro:after,.crystal-concierge:after{display:none}
+
+.about-hero .page-hero-image{border-radius:4px 180px 4px 4px}
+.about-hero .page-hero-image img{object-position:center 43%}
+.story-title h2{margin-top:0}
+.values{border-radius:0 74px 6px 0}
+.values>h2{max-width:760px;margin:0;font-size:clamp(50px,6vw,82px);line-height:.92}
+.about-gallery div:first-child{border-radius:4px 120px 4px 4px}
+.about-gallery div:last-child{border-radius:4px 4px 90px 4px}
+.about-gallery div:first-child img{object-position:center 48%}
+
+.event-hero-photo{border-radius:4px 150px 4px 4px;border:1px solid color-mix(in srgb,var(--gold) 58%,transparent)}
+.event-hero-photo img{object-position:center 44%}
+.event-form-section>div{max-width:620px}
+
+.crystals-hero-image{border-radius:4px 170px 4px 4px}
+.crystals-hero-image img{object-position:center 48%}
+.crystal-vendor-image,.crystal-detail-image{border-radius:4px 100px 4px 4px}
+.crystal-art-amethyst,.crystal-art-jade{opacity:.08}
+
+.circle-intro{text-align:left;max-width:1120px;padding-inline:clamp(24px,8vw,125px)}
+.circle-intro h2{max-width:860px;margin:0 0 28px}
+.circle-intro>p:last-child{max-width:760px;margin-left:auto}
+.circle-types article:nth-child(n){background:transparent;border-radius:0}
+.circle-gallery .wide{border-radius:4px 130px 4px 4px}
+.circle-gallery .tall{border-radius:4px 100px 4px 4px}
+
+.reflections-hero h1{margin-top:0}
+.reflections-cta h2{margin-top:0}
+.links-community{grid-template-columns:1fr auto;align-items:center}
+
+@media(max-width:850px){
+  .about-hero .page-hero-image,.event-hero-photo,.crystals-hero-image{border-radius:4px 100px 4px 4px}
+  .values{border-radius:0 54px 4px 0}
+  .values>h2{font-size:clamp(44px,12vw,62px)}
+  .circle-intro{text-align:left;padding:88px 24px}
+  .circle-intro>p:last-child{margin-left:0}
+  .event-hero-photo{margin:28px 24px 0;min-height:520px}
+  .event-hero-photo img{object-position:center 42%}
+  .crystals-hero-image img{object-position:center 43%}
+}
+
+@media(max-width:430px){
+  .event-hero-photo{min-height:450px}
+  .site-header>.button-small{padding-inline:10px;font-size:9px}
+  .site-header>.button-small .cta-arrow{display:none}
+}
+
+@media(prefers-reduced-motion:reduce){
+  .image-reveal{animation:none}
+  .cta-arrow,.button{transition:none}
+}
