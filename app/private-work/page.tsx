@@ -2,7 +2,7 @@ import Image from 'next/image';
 import {Footer, Header} from '../components';
 import {InquiryForm} from '../inquiry-form';
 import {ReflectionsSlider} from '../reflections-slider';
-import {CalBookingButton, CalInlineBooking} from '../cal-booking';
+import {CalInlineBooking} from '../cal-booking';
 
 export default function InnerTemple(){
   return <main className="inner-temple-page">
@@ -46,6 +46,7 @@ export default function InnerTemple(){
         <p>Prayer, affirmations, intuitive messages, reflection, silence, or moments of spiritual connection may arise naturally.</p>
         <p>At times, there may be invitations to connect with your guardian angels, benevolent ancestors, or the Divine, always in a way that honors your own beliefs and relationship with Spirit.</p>
         <p className="sacred-space-emphasis">The distance does not make the experience less personal. It allows you to receive from the place where you already feel most at home.</p>
+        <div className="actions"><a className="button button-light" href="#book-inner-temple">Book Your Session</a></div>
       </div>
     </section>
 
@@ -69,6 +70,7 @@ export default function InnerTemple(){
         <p>You do not need to perform, prepare, or arrive with the right words.</p>
         <p className="unique-closing">You simply bring what is present.</p>
         <p className="unique-last">I meet you there.</p>
+        <div className="actions"><a className="button button-light" href="#book-inner-temple">Book Your Session</a></div>
       </div>
     </section>
 
@@ -84,7 +86,12 @@ export default function InnerTemple(){
 
     <section className="inner-temple-booking" id="book-inner-temple"><div className="booking-intro"><p className="eyebrow">Ready when you are</p><h2>Book your Inner Temple session</h2><p>Choose a time that feels right for you and complete your booking below.</p></div><CalInlineBooking event="inner-temple" label="Book an Inner Temple session"/></section>
 
-    <section className="inquiry inquiry-vertical inquiry-questions" id="questions"><div className="reveal"><p className="eyebrow">Have a question?</p><h2>Not sure yet? Reach out.</h2><p>If you have a question about The Inner Temple or want to make sure it feels like the right fit, send me a note and I’ll be happy to help.</p><p>Rather talk it through? Book a connection call and we’ll see if The Inner Temple is right for you.</p><div className="actions"><CalBookingButton event="connection-call" className="button">Book a Connection Call</CalBookingButton></div></div><InquiryForm/></section>
+    <section className="inquiry inquiry-vertical inquiry-questions" id="questions"><div className="reveal"><p className="eyebrow">Have a question?</p><h2>Not sure yet? Reach out.</h2><p>If you have a question about The Inner Temple or want to make sure it feels like the right fit, send me a note and I’ll be happy to help.</p><p>Rather talk it through? Book a connection call and we’ll see if The Inner Temple is right for you.</p><div className="actions"><a href="#book-connection-call" className="button">Book a Connection Call</a></div></div><InquiryForm/></section>
+
+    <section className="inner-temple-booking" id="book-connection-call">
+      <div className="booking-intro"><h2>Book a Connection Call</h2></div>
+      <CalInlineBooking event="connection-call" label="Book a Connection Call"/>
+    </section>
     <Footer/>
   </main>;
 }
