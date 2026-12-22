@@ -1,6 +1,6 @@
 'use client';
 
-import {useEffect, useState} from 'react';
+import {useEffect, useRef, useState} from 'react';
 import {createPortal} from 'react-dom';
 
 /*
@@ -19,8 +19,6 @@ import {createPortal} from 'react-dom';
 
   Payments for paid events are set up inside Cal (Stripe app on the event type).
 
-  The booking page is shown in a frame. This needs no Cal script, so there is
-  nothing to load or initialise and nothing that can break the page.
 */
 
 const calUser = 'zenaida-duarte-rgkmmm';
@@ -71,12 +69,45 @@ export function CalBookingButton({event, children, className = 'button button-ac
   </>;
 }
 
-/* The booking calendar embedded right on the page. */
+// Cal.com's embed snippet, using the default namespace for this page's one calendar.
+type CalApi = ((...args: unknown[]) => void) & {q: unknown[][]; ns: Record<string, unknown>; loaded: boolean};
+
+function getCal() {
+  const host = window as Window & {Cal?: CalApi};
+  if (host.Cal) return host.Cal;
+
+  const queue: unknown[][] = [];
+  const cal = host.Cal = Object.assign((...args: unknown[]) => { queue.push(args); },
+    {q: queue, ns: {}, loaded: true});
+  cal('init', {origin: 'https://cal.com'});
+  const script = document.createElement('script');
+  script.src = 'https://app.cal.com/embed/embed.js';
+  script.async = true;
+  document.head.appendChild(script);
+  return cal;
+}
+
 export function CalInlineBooking({event, label}: {event: string; label: string}) {
+  const container = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const element = container.current;
+    if (!element) return;
+    const cal = getCal();
+    cal('inline', {
+      elementOrSelector: element,
+      calLink: `${calUser}/${event}`,
+      config: {layout: 'month_view', theme: 'light', iframeAttrs: {title: label, allow: 'payment'}},
+    });
+    cal('ui', {
+      theme: 'light',
+      cssVarsPerTheme: {light: {'cal-brand': '#A62E35', 'cal-brand-text': '#F4E8D2'}},
+    });
+    return () => element.replaceChildren();
+  }, [event, label]);
+
   return <>
-    <div className="inner-temple-calendar">
-      <iframe src={calFrameUrl(event)} title={label} loading="lazy" style={{width: '100%', height: '100%', border: 0, display: 'block'}} allow="payment" />
-    </div>
+    <div className="inner-temple-calendar" ref={container} />
     <p className="calendar-fallback"><a href={calUrl(event)} target="_blank" rel="noopener noreferrer">Open the booking calendar in a new tab</a></p>
   </>;
 }

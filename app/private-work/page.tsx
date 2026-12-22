@@ -15,7 +15,7 @@ export default function InnerTemple(){
         <p className="inner-temple-subheading">An intimate journey of energy healing, prayer, and sacred connection.</p>
         <p className="virtual-positioning">A 60-minute virtual experience, received from the comfort of your own space.</p>
         <div className="session-price"><b>Virtual · 60 minutes · $111</b><span>Mobile available by inquiry. Pricing varies by location and travel.</span></div>
-        <div className="actions"><CalBookingButton event="inner-temple">Book Your Session</CalBookingButton><a className="text-link" href="#questions">Have a Question? →</a></div>
+        <div className="actions"><a className="button button-accent" href="#book-inner-temple">Book Your Session</a><a className="text-link" href="#questions">Have a Question? →</a></div>
       </div>
       <div className="page-hero-image inner-temple-virtual-photo image-reveal"><Image src="/images/zen-inner-temple-prayer.jpg" alt="Zen smiling with her hands together in prayer in warm garden light" fill priority sizes="(max-width:850px) 100vw, 48vw"/></div>
     </section>
